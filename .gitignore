@@ -1,0 +1,14 @@
+.idea/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+runs/
+english_hindi_weights/
+weights/
+
+.DS_Store
+Thumbs.db
